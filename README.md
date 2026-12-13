@@ -8,7 +8,7 @@ I recorded six seconds of pen on paper. Can you guess what I wrote?
 
 ## Try it with a model
 
-I gave GPT-6.3 Astra a video with the writing out of frame. Try the same prompt with just the audio in a fresh chat.
+I gave GPT-6.3 Astra a video with the writing out of frame. Try the same prompt with just the [audio](./clip-01.m4a) in a fresh chat.
 
 > What did I write?
 
